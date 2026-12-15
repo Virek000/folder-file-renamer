@@ -83,6 +83,7 @@ The project will follow a modular Python package structure, separating core func
 
 The repository will also include dedicated directories for automated tests, documentation and examples.
 
+
 ## Development Roadmap
 
 Development will take place incrementally, with functionality introduced and tested in stages.
@@ -90,15 +91,17 @@ Development will take place incrementally, with functionality introduced and tes
 | Version | Planned milestone |
 |---|---|
 | 0.1.0 | Project foundation and documentation |
-| 0.2.0 | Initial file-renaming functionality |
-| 0.3.0 | Configurable filename generation |
-| 0.4.0 | Safety mechanisms and preview functionality |
-| 0.5.0 | Error handling and validation |
-| 0.6.0 | Automated testing |
+| 0.2.0 | Core application structure |
+| 0.3.0 | Directory scanning and file selection |
+| 0.4.0 | Filename generation |
+| 0.5.0 | Safe renaming operations |
+| 0.6.0 | Testing and quality assurance |
 | 0.7.0 | Command-line interface |
-| 0.8.0 | Logging and configuration improvements |
+| 0.8.0 | Configuration, logging and documentation |
 | 0.9.0 | Graphical user interface |
 | 1.0.0 | First stable release |
+
+The roadmap represents planned development milestones and may be adjusted as the project evolves.
 
 ## Project Status
 
